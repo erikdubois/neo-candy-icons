@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026.11.20 — White Flameshot tray icon
+
+### What Changed
+
+- Flameshot's tray icon is white again, like its tray neighbours. It showed the orange-red candy flame in the ohmychadwm tray.
+
+### Technical Details
+
+- `al-beautyline` shipped a white `flameshot-tray` only at 16 and 22 px; the scalable one was the colour flame. The tray asks for a size between those, so Qt picked the scalable icon. The scalable `flameshot-tray.svg` was a symlink to the colour `flameshot.svg`; it is now a real file holding the same white glyph as `apps/22`. The app icon (`org.flameshot.Flameshot`) stays in colour. Tested on the Kiro VM (ohmychadwm).
+
+### Files Modified
+
+- `usr/share/icons/al-beautyline/apps/scalable/flameshot-tray.svg`
+- `CHANGELOG.md`
+
 ## 2026.11.07 — Upstream check script, Candy fallback fixed
 
 ### What Changed
