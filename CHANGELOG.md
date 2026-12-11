@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026.12.11 — A Kiro icon for archlinux-logout
+
+### What Changed
+
+- archlinux-logout has its own icon: a power ring with a "k" as the power line, in a cyan-to-teal candy line.
+  It was the orange shutdown button, so it could not be told apart from Shut Down. The Calamares install
+  slideshow uses the Surfn Kiro twin of this icon.
+
+### Technical Details
+
+- `al-beautyline/apps/scalable/archlinux-logout.svg` was a symlink to `system-shutdown.svg`; it is now a real file.
+  `system-shutdown.svg` itself is untouched (session/power icons stay as drawn). One stroked path,
+  `viewBox 0 0 48 48`, 64x64, `stroke-width 4`, round caps and joins, gradient `rgb(0,198,255)` to
+  `rgb(56,249,215)`. Checked at 64 and 22 px next to al-candy siblings; `check-icons.sh` clean.
+
+### Files Modified
+
+- `usr/share/icons/al-beautyline/apps/scalable/archlinux-logout.svg`
+
 ## 2026.11.20 — White Flameshot tray icon
 
 ### What Changed
