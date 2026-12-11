@@ -9,6 +9,8 @@
   slideshow uses the Surfn Kiro twin of this icon.
 - Alacritty-, Fish- and Fastfetch-tweak-tool have their own icons: a `>_` prompt with each tool's mark (sliders, a
   fish, info bars), one candy ramp each (Sun-fire, Cochiti Lake, Purple-deep).
+- The four KiroTux premium apps share one brand icon: a cut gem as a candy line, Cochiti Lake (Hyprland),
+  pink-coral (Niri), Sun-fire (Wayfire) and Quepal (the X11 Kiro TWM Tweak Tool Premium).
 
 ### Technical Details
 
@@ -18,12 +20,17 @@
   `rgb(56,249,215)`. Checked at 64 and 22 px next to al-candy siblings; `check-icons.sh` clean.
 - `al-beautyline/apps/scalable/{alacritty,fish,fastfetch}-tweak-tool.svg`: one stroked path each, `stroke-width 4`,
   same `viewBox`/size as the logout icon. They show once the apps ask for these names (`Icon=`).
+- `al-beautyline/apps/scalable/{kirotux-hyprland,kirotux-niri,kirotux-wayfire,kiro-twm-tweak-tool}-premium.svg`: one
+  stroked path each (outline plus facets), `stroke-width 3.2`, diagonal two-stop gradient; the apps ask for these
+  names since today. `check-icons.sh` clean.
 
 ### Files Modified
 
 - `usr/share/icons/al-beautyline/apps/scalable/archlinux-logout.svg`
 - `usr/share/icons/al-beautyline/apps/scalable/alacritty-tweak-tool.svg`, `fish-tweak-tool.svg`,
   `fastfetch-tweak-tool.svg` (new)
+- `usr/share/icons/al-beautyline/apps/scalable/kirotux-hyprland-premium.svg`, `kirotux-niri-premium.svg`,
+  `kirotux-wayfire-premium.svg`, `kiro-twm-tweak-tool-premium.svg` (new)
 
 ## 2026.11.20 — White Flameshot tray icon
 
